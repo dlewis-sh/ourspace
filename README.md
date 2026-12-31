@@ -2,7 +2,9 @@
 
 **A community-built, open-source 2006 MySpace-inspired social network — zero algorithms, zero ads, and invite-only by design.**
 
-> **Live Preview:** [**ourspace-teal.vercel.app**](https://ourspace-teal.vercel.app) *(invite-only live preview powered by Next.js, Turso & Cloudflare R2)*
+> **Interactive Demo & Tour (No Login Needed):** [**ourspace-teal.vercel.app/demo**](https://ourspace-teal.vercel.app/demo) *(try live 2006 themes, safe Custom CSS, retro synth music player, Top 8 drag-and-drop, and wall stickers right in your browser!)*
+>
+> **Live Instance:** [**ourspace-teal.vercel.app**](https://ourspace-teal.vercel.app) *(invite-only preview powered by Next.js, Turso & Cloudflare R2)*
 
 ---
 

@@ -1,6 +1,6 @@
 import React from "react";
 import Link from "next/link";
-import { Users } from "lucide-react";
+import { Compass, Users } from "lucide-react";
 import { siteConfig } from "@/lib/site-config";
 
 export function PublicShell({
@@ -35,9 +35,18 @@ export function PublicShell({
             <div className="text-[11px] text-[#b8d4f4] mt-0.5">{subtitle}</div>
           </div>
         </Link>
-        <span className="text-[11px] bg-[#002266] border border-[#336699] px-2.5 py-1 rounded-[2px] text-[#ffcc99] font-semibold">
-          {siteConfig.publicBadge}
-        </span>
+        <div className="flex items-center gap-2">
+          <Link
+            href="/demo"
+            className="inline-flex items-center gap-1 text-[11px] bg-[#ff6600] hover:bg-[#ff7a1f] border border-[#ffaa55] px-2.5 py-1 rounded-[2px] text-white font-bold hover:text-white hover:no-underline"
+          >
+            <Compass className="w-3.5 h-3.5" />
+            Live Demo Tour
+          </Link>
+          <span className="text-[11px] bg-[#002266] border border-[#336699] px-2.5 py-1 rounded-[2px] text-[#ffcc99] font-semibold">
+            {siteConfig.publicBadge}
+          </span>
+        </div>
       </header>
       <div
         style={{ backgroundColor: "var(--os-subnav-bg)" }}

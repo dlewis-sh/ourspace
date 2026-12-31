@@ -1,8 +1,9 @@
 "use client";
 
 import React, { useActionState, useState } from "react";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { KeyRound, LogIn } from "lucide-react";
+import { Compass, KeyRound, LogIn } from "lucide-react";
 import { loginAction, type ActionState } from "@/app/actions/auth";
 import type { OAuthProviderId } from "@/lib/oauth";
 import { OAuthButtons } from "@/components/OAuthButtons";
@@ -52,6 +53,15 @@ export function LoginForms({
                 Google, GitHub, or Discord (never Facebook!).
               </li>
             </ul>
+            <div className="pt-2 border-t border-[#d9e7f5] flex flex-wrap items-center justify-between gap-2.5">
+              <span className="text-[12px] text-[#335577]">
+                Just visiting? Try themes, Top 8, music &amp; stickers with no login:
+              </span>
+              <Link href="/demo" className="os-btn os-btn-primary">
+                <Compass className="w-3.5 h-3.5" />
+                Take the Interactive Demo Tour &raquo;
+              </Link>
+            </div>
           </div>
         </div>
 
