@@ -146,7 +146,7 @@ export default async function HomePage() {
       {showHomeTheme && (
         <>
           <style dangerouslySetInnerHTML={{ __html: homeThemeCss }} />
-          <SparkleCursor enabled={userTheme.sparkleCursor} />
+          <SparkleCursor enabled={userTheme.sparkleCursor} style={userTheme.cursorTrailStyle} />
         </>
       )}
 
