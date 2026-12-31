@@ -1,0 +1,14 @@
+services:
+  ourspace:
+    build: .
+    container_name: ourspace
+    restart: unless-stopped
+    ports:
+      - "${PORT:-3000}:3000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - DATABASE_URL=file:/app/data/ourspace.db
+    volumes:
+      - ./data:/app/data
