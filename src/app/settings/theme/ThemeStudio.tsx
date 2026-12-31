@@ -13,7 +13,9 @@ import {
   Upload,
 } from "lucide-react";
 import {
+  CURSOR_TRAIL_OPTIONS,
   FONT_MAP,
+  type CursorTrailStyle,
   PATTERN_OPTIONS,
   PROFILE_BLINKIES,
   THEME_PRESETS,
@@ -424,7 +426,28 @@ export function ThemeStudio({
                     }
                     className="accent-[#ff6600]"
                   />
-                  ✨ 2006 Sparkle Cursor Trail
+                  ✨ 2006 Cursor Trail
+                </label>
+                <label className="inline-flex items-center gap-2 font-bold text-[#003399]">
+                  Trail style
+                  <select
+                    className="os-input"
+                    value={theme.cursorTrailStyle ?? "sparkles"}
+                    disabled={!theme.sparkleCursor}
+                    onChange={(e) =>
+                      setTheme((prev) => ({
+                        ...prev,
+                        presetId: "custom",
+                        cursorTrailStyle: e.target.value as CursorTrailStyle,
+                      }))
+                    }
+                  >
+                    {CURSOR_TRAIL_OPTIONS.map((option) => (
+                      <option key={option.id} value={option.id}>
+                        {option.label}
+                      </option>
+                    ))}
+                  </select>
                 </label>
                 <label className="inline-flex items-center gap-2 font-bold text-[#003399] cursor-pointer">
                   <input

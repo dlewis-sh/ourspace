@@ -334,7 +334,7 @@ export default async function ProfilePage({
       {showCustomTheme && (
         <>
           <style dangerouslySetInnerHTML={{ __html: scopedThemeCss }} />
-          <SparkleCursor enabled={profileTheme.sparkleCursor} />
+          <SparkleCursor enabled={profileTheme.sparkleCursor} style={profileTheme.cursorTrailStyle} />
         </>
       )}
 
