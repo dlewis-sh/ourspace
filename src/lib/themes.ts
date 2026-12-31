@@ -9,6 +9,15 @@ export type PatternId =
 
 export type FontChoice = "verdana" | "comic" | "georgia" | "courier" | "trebuchet" | "modern";
 
+export type CursorTrailStyle = "sparkles" | "hearts" | "stars" | "matrix";
+
+export const CURSOR_TRAIL_OPTIONS: Array<{ id: CursorTrailStyle; label: string }> = [
+  { id: "sparkles", label: "Classic Sparkles" },
+  { id: "hearts", label: "Pixel Hearts" },
+  { id: "stars", label: "Shooting Stars" },
+  { id: "matrix", label: "Matrix Bits" },
+];
+
 export interface ProfileThemeConfig {
   presetId: string;
   canvasBg: string;
@@ -27,6 +36,7 @@ export interface ProfileThemeConfig {
   patternId: PatternId;
   wallpaperUrl: string;
   sparkleCursor: boolean;
+  cursorTrailStyle?: CursorTrailStyle; // Older saved themes use Classic Sparkles.
   marqueeHeadline: boolean;
   badges: string[];
 }
@@ -146,6 +156,7 @@ export const DEFAULT_THEME_CONFIG: ProfileThemeConfig = {
   patternId: "none",
   wallpaperUrl: "",
   sparkleCursor: false,
+  cursorTrailStyle: "sparkles",
   marqueeHeadline: false,
   badges: [],
 };
@@ -365,6 +376,9 @@ export function parseProfileTheme(rawJson: string | null | undefined): ProfileTh
       patternId: validPattern,
       wallpaperUrl,
       sparkleCursor: Boolean(parsed.sparkleCursor),
+      cursorTrailStyle:
+        CURSOR_TRAIL_OPTIONS.find((option) => option.id === parsed.cursorTrailStyle)?.id ??
+        "sparkles",
       marqueeHeadline: Boolean(parsed.marqueeHeadline),
       badges,
     };
