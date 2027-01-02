@@ -72,7 +72,7 @@ const TOUR_STEPS: TourStep[] = [
     id: "themes",
     title: "2. Live Theme Studio & Plain View Escape",
     summary:
-      "Click any of the 7 built-in presets below, toggle the sparkle cursor, or test scoped Custom CSS live. Hit 'Plain View' anytime if a friend's glitter theme gets too wild!",
+      "Click any of the built-in presets below, toggle the sparkle cursor, or test scoped Custom CSS live. Hit 'Plain View' anytime if a friend's glitter theme gets too wild!",
     tab: "profile",
     targetId: "tour-theme-bar",
   },
