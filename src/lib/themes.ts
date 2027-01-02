@@ -5,7 +5,13 @@ export type PatternId =
   | "polka"
   | "diagonal"
   | "grid"
-  | "gingham";
+  | "gingham"
+  | "bubbles"
+  | "clouds"
+  | "plaid"
+  | "halftone"
+  | "arcade"
+  | "notebook";
 
 export type FontChoice = "verdana" | "comic" | "georgia" | "courier" | "trebuchet" | "modern";
 
@@ -73,6 +79,12 @@ export const PATTERN_OPTIONS: Array<{ id: PatternId; label: string }> = [
   { id: "diagonal", label: "Diagonal Stripes" },
   { id: "grid", label: "Cyber / Vapor Grid" },
   { id: "gingham", label: "Cozy Gingham" },
+  { id: "bubbles", label: "Glossy Aqua Bubbles" },
+  { id: "clouds", label: "Blue Sky Clouds" },
+  { id: "plaid", label: "Grunge Flannel Plaid" },
+  { id: "halftone", label: "Pop-Punk Halftone" },
+  { id: "arcade", label: "Arcade Carpet" },
+  { id: "notebook", label: "Ruled Notebook Paper" },
 ];
 
 export interface ProfileBlinkie {
@@ -313,6 +325,162 @@ export const THEME_PRESETS: ThemePreset[] = [
       badges: [],
     },
   },
+  {
+    id: "aero-glass",
+    name: "Frutiger Aero Glass",
+    tagline: "Glossy aqua bubbles, fresh green & frosted glass panels",
+    config: {
+      presetId: "aero-glass",
+      canvasBg: "#d2f0f9",
+      boxBg: "#f4fcff",
+      boxBorder: "#3aa6cf",
+      boxHeaderBg: "#0b6e99",
+      boxHeaderText: "#ffffff",
+      accentBg: "#d9f2c4",
+      accentText: "#2c5f0f",
+      textColor: "#0c2c3b",
+      linkColor: "#075a80",
+      tableLabelBg: "#c9ebf7",
+      tableValueBg: "#e6f7fc",
+      fontChoice: "modern",
+      cardOpacity: 84,
+      patternId: "bubbles",
+      wallpaperUrl: "",
+      sparkleCursor: false,
+      marqueeHeadline: false,
+      badges: ["certifiedcool"],
+    },
+  },
+  {
+    id: "luna-skies",
+    name: "Luna Blue Skies",
+    tagline: "Family-PC blue title bars, cream panels & a green start",
+    config: {
+      presetId: "luna-skies",
+      canvasBg: "#cbe3fc",
+      boxBg: "#fbfaf3",
+      boxBorder: "#1f5fd6",
+      boxHeaderBg: "#0f4fc4",
+      boxHeaderText: "#ffffff",
+      accentBg: "#2f7d27",
+      accentText: "#ffffff",
+      textColor: "#14213a",
+      linkColor: "#0b3fa8",
+      tableLabelBg: "#d6e4fa",
+      tableValueBg: "#ece9d8",
+      fontChoice: "trebuchet",
+      cardOpacity: 96,
+      patternId: "clouds",
+      wallpaperUrl: "",
+      sparkleCursor: false,
+      marqueeHeadline: false,
+      badges: ["survivor2006"],
+    },
+  },
+  {
+    id: "grunge-plaid",
+    name: "Garage Grunge Plaid",
+    tagline: "Worn flannel, mixtape black & rusty red",
+    config: {
+      presetId: "grunge-plaid",
+      canvasBg: "#3a1517",
+      boxBg: "#1c1715",
+      boxBorder: "#a8433a",
+      boxHeaderBg: "#7f2a25",
+      boxHeaderText: "#fdf3e7",
+      accentBg: "#3b2a1c",
+      accentText: "#f0b45c",
+      textColor: "#f1e6d8",
+      linkColor: "#f3a683",
+      tableLabelBg: "#33231f",
+      tableValueBg: "#261c19",
+      fontChoice: "courier",
+      cardOpacity: 94,
+      patternId: "plaid",
+      wallpaperUrl: "",
+      sparkleCursor: false,
+      marqueeHeadline: false,
+      badges: ["musiclover", "coffee"],
+    },
+  },
+  {
+    id: "halftone-zine",
+    name: "Pop-Punk Zine",
+    tagline: "Photocopied dots, highlighter yellow & thick black ink",
+    config: {
+      presetId: "halftone-zine",
+      canvasBg: "#fff3a0",
+      boxBg: "#ffffff",
+      boxBorder: "#111111",
+      boxHeaderBg: "#111111",
+      boxHeaderText: "#ffe84d",
+      accentBg: "#ff5fa2",
+      accentText: "#111111",
+      textColor: "#111111",
+      linkColor: "#a3004f",
+      tableLabelBg: "#ffd1e3",
+      tableValueBg: "#fff7c2",
+      fontChoice: "comic",
+      cardOpacity: 100,
+      patternId: "halftone",
+      wallpaperUrl: "",
+      sparkleCursor: false,
+      marqueeHeadline: true,
+      badges: ["musiclover"],
+    },
+  },
+  {
+    id: "neon-arcade",
+    name: "Neon Arcade Carpet",
+    tagline: "Blacklight squiggles, token gold & one more credit",
+    config: {
+      presetId: "neon-arcade",
+      canvasBg: "#0a0718",
+      boxBg: "#140f2b",
+      boxBorder: "#ff3fa4",
+      boxHeaderBg: "#5a22d6",
+      boxHeaderText: "#ffffff",
+      accentBg: "#10304a",
+      accentText: "#ffd23f",
+      textColor: "#ece8ff",
+      linkColor: "#4fe3ff",
+      tableLabelBg: "#251a4d",
+      tableValueBg: "#1a1338",
+      fontChoice: "verdana",
+      cardOpacity: 93,
+      patternId: "arcade",
+      wallpaperUrl: "",
+      sparkleCursor: true,
+      marqueeHeadline: true,
+      badges: ["gamer", "certifiedcool"],
+    },
+  },
+  {
+    id: "scrapbook-notebook",
+    name: "Scrapbook Notebook",
+    tagline: "Ruled paper, pressed flowers & washi-tape pink",
+    config: {
+      presetId: "scrapbook-notebook",
+      canvasBg: "#fdfaf0",
+      boxBg: "#fffefa",
+      boxBorder: "#b58a9c",
+      boxHeaderBg: "#8c4f68",
+      boxHeaderText: "#ffffff",
+      accentBg: "#dfe8cf",
+      accentText: "#43552a",
+      textColor: "#3a2d2b",
+      linkColor: "#8a3557",
+      tableLabelBg: "#f3dfe4",
+      tableValueBg: "#fbf3ec",
+      fontChoice: "georgia",
+      cardOpacity: 97,
+      patternId: "notebook",
+      wallpaperUrl: "",
+      sparkleCursor: false,
+      marqueeHeadline: false,
+      badges: ["familyfirst"],
+    },
+  },
 ];
 
 const HEX_COLOR_RE = /^#[0-9a-fA-F]{6}$/;
@@ -395,6 +563,12 @@ export function isCustomizedProfile(
   );
 }
 
+/** A self-contained SVG tile as a CSS background, so patterns never load anything external. */
+function svgTile(width: number, height: number, shapes: string): string {
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}">${shapes}</svg>`;
+  return `background-image: url("data:image/svg+xml,${encodeURIComponent(svg)}"); background-size: ${width}px ${height}px;`;
+}
+
 export function getPatternCss(patternId: PatternId, accentHex: string): string {
   switch (patternId) {
     case "checkerboard":
@@ -409,6 +583,43 @@ export function getPatternCss(patternId: PatternId, accentHex: string): string {
       return `background-image: linear-gradient(${accentHex}33 1px, transparent 1px), linear-gradient(90deg, ${accentHex}33 1px, transparent 1px); background-size: 24px 24px;`;
     case "gingham":
       return `background-image: linear-gradient(90deg, ${accentHex}22 50%, transparent 50%), linear-gradient(${accentHex}22 50%, transparent 50%); background-size: 26px 26px;`;
+    case "bubbles": {
+      const bubble = (x: number, y: number, r: number) =>
+        `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff" fill-opacity=".2" stroke="#fff" stroke-opacity=".6"/>` +
+        `<ellipse cx="${x - r * 0.25}" cy="${y - r * 0.45}" rx="${r * 0.45}" ry="${r * 0.25}" fill="#fff" fill-opacity=".55"/>`;
+      return svgTile(
+        160,
+        160,
+        bubble(36, 40, 22) + bubble(112, 28, 10) + bubble(118, 104, 30) + bubble(44, 120, 13) + bubble(76, 78, 6)
+      );
+    }
+    case "clouds": {
+      const cloud = (x: number, y: number, scale: number) =>
+        `<path transform="translate(${x} ${y}) scale(${scale})" d="M12 40a12 12 0 0 1 2-24 18 18 0 0 1 34-6 15 15 0 0 1 24 8 11 11 0 0 1 2 22z" fill="#fff" fill-opacity=".7"/>`;
+      return svgTile(260, 180, cloud(18, 20, 1.2) + cloud(150, 100, 1) + cloud(60, 128, 0.55));
+    }
+    case "plaid": {
+      const stripes = (angle: string) =>
+        `linear-gradient(${angle}, rgba(0,0,0,0.3) 0 18px, transparent 18px 30px, ${accentHex}55 30px 34px, transparent 34px 46px, rgba(255,255,255,0.1) 46px 48px, transparent 48px)`;
+      return `background-image: ${stripes("90deg")}, ${stripes("0deg")}; background-size: 64px 64px;`;
+    }
+    case "halftone":
+      return `background-image: radial-gradient(${accentHex}22 3px, transparent 3.5px), radial-gradient(${accentHex}22 1.6px, transparent 2.1px); background-size: 16px 16px; background-position: 0 0, 8px 8px;`;
+    case "arcade":
+      return svgTile(
+        140,
+        140,
+        `<g fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".24">` +
+          `<path d="M12 30q8-14 16 0t16 0 16 0" stroke="#4fe3ff"/>` +
+          `<path d="M92 16l20 6-15 15z" stroke="#ffd23f"/>` +
+          `<path d="M84 78l10 12 8-14 10 12 8-14" stroke="${accentHex}"/>` +
+          `<circle cx="34" cy="82" r="9" stroke="#7dff6b"/>` +
+          `<path d="M62 118q14-4 10 8t10 8" stroke="#ffd23f"/>` +
+          `<path d="M16 122h12M22 116v12M70 56h10M75 51v10M122 118h8" stroke="#4fe3ff"/>` +
+          `</g>`
+      );
+    case "notebook":
+      return `background-image: linear-gradient(90deg, rgba(220,80,100,0.4) 1px, transparent 1px), linear-gradient(transparent 23px, rgba(70,120,190,0.24) 23px); background-size: 100% 100%, 24px 24px; background-position: 7px 0, 0 0; background-repeat: no-repeat, repeat;`;
     default:
       return "";
   }
